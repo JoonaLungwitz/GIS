@@ -10,10 +10,5 @@
 ## EP 03
 ### Standortanalyse
 ![Open Air Kino](./Open_Air_Kino.png)
-### Nr.	Kriterium				        Bewertung für einen Standort			Entscheidungsregel
-### 1	Größe der Grünfläche		  Je größer, desto besser			      mindestens 5.000 m²
-### 2	Bevölkerungsdichte			  Je höher, desto besser			      mindestens 5.000 Einwohner/km²
-### 3	ÖPNV-Erreichbarkeit		    Je näher, desto besser			      Haltestelle maximal 500 m entfern	
-### 4	Abstand zu Wohngebieten	 	Ausreichender Abstand             mindestens 100 m
-### 5	Lärmbelastung			        Je geringer, desto besser			    midestens 200m Abstand zu großen Straßen
+##### Für die Standortanalyse zum Thema „Wo sollte in Berlin ein neues Open-Air-Kino entstehen?“ eignen sich diese fünf Kriterien, da sie für die Umsetzbarkeit relavante Daten berücksichtigt. Die Größe der Grünfläche ist entscheidend, um ausreichend Platz für eine Leinwand, Sitzgelegenheiten und Besucher zu schaffen. Eine hohe Bevölkerungsdichte erhöht das potenzielle Publikum und damit die Nachfrage nach einem Open-Air-Kino. Die gute Erreichbarkeit durch den öffentlichen Nahverkehr ermöglicht es möglichst vielen Menschen, den Standort unkompliziert zu erreichen. Gleichzeitig ist ein ausreichender Abstand zu Wohngebieten wichtig, um mögliche Lärmbelästigungen für Anwohner zu vermeiden. Auch die Entfernung zu großen Straßen spielt eine Rolle, da eine geringere Lärmbelastung zu einer angenehmen Kinoatmosphäre beiträgt.
 
