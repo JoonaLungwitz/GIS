@@ -10,3 +10,10 @@
 ## EP 03
 ### Standortanalyse
 ![Open Air Kino](./Open_Air_Kino.png)
+### Nr.	Kriterium				        Bewertung für einen Standort			Entscheidungsregel
+### 1	Größe der Grünfläche		  Je größer, desto besser			      mindestens 5.000 m²
+### 2	Bevölkerungsdichte			  Je höher, desto besser			      mindestens 5.000 Einwohner/km²
+### 3	ÖPNV-Erreichbarkeit		    Je näher, desto besser			      Haltestelle maximal 500 m entfern	
+### 4	Abstand zu Wohngebieten	 	Ausreichender Abstand             mindestens 100 m
+### 5	Lärmbelastung			        Je geringer, desto besser			    midestens 200m Abstand zu großen Straßen
+
