@@ -7,4 +7,6 @@
 ### Datenklassifikation
 ![Datenklassifikation - Seite 1](Berlin_LOR_bev19.png)
 [UE 2 – Datenklassifikation als PDF anzeigen](./UE_2_Datenklssifikation.pdf)
-![Open-Air-Kino](Open-Air-Kino.png)
+## EP 03
+### Standortanalyse
+![Open Air Kino](./Open_Air_Kino.png)
